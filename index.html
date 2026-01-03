@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DeepThought - Technical Project Management</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Top Navigation -->
+    <nav class="navbar">
+        <div class="logo">
+            <img src="https://deepthought.education/assets/images/logo/logo.svg" alt="DeepThought Logo">
+        </div>
+        <div class="nav-links">
+            <div class="nav-item nav-icon-btn"><i class="fas fa-home"></i></div>
+            <div class="nav-item nav-icon-btn"><i class="fas fa-tools"></i></div>
+            <div class="nav-item nav-icon-btn notification">
+                <i class="fas fa-bell"></i>
+                <span class="notification-dot"></span>
+            </div>
+            <div class="nav-item profile">
+                <img src="./assets/7ac85301b9bfc59f733c9f17f2bede82c41154f1.jpg" alt="Profile">
+            </div>
+            <div class="nav-item three-dots"><i class="fas fa-ellipsis-v"></i></div>
+        </div>
+    </nav>
+
+    <!-- Sidebar (Journey Board) -->
+    <div class="sidebar left-sidebar collapsed" id="left-sidebar">
+        <div class="sidebar-header">
+            <h3>Journey Board</h3>
+            <button class="toggle-btn" id="left-sidebar-toggle"><i class="fas fa-arrow-right"></i></button>
+        </div>
+        <div class="sidebar-content">
+            <ul id="journey-list">
+                <!-- Dynamic Content -->
+            </ul>
+        </div>
+    </div>
+
+    <!-- Sidebar (Notice Board) -->
+    <div class="sidebar right-sidebar">
+        <div class="sidebar-header-vertical">
+            <div class="notice-board-tab">
+                <i class="fas fa-times"></i>
+                <span>N</span>
+                <span>o</span>
+                <span>t</span>
+                <span>i</span>
+                <span>c</span>
+                <span>e</span>
+                <span class="spacer"></span>
+                <span>B</span>
+                <span>o</span>
+                <span>a</span>
+                <span>r</span>
+                <span>d</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="project-header">
+            <h1 id="project-title">Loading...</h1>
+            <button class="submit-task-btn">Submit Task</button>
+        </div>
+
+        <div class="project-description-container">
+            <div class="project-info">
+                <h2 id="task-title">Loading...</h2>
+                <p id="task-description">Loading...</p>
+            </div>
+        </div>
+
+        <div class="assets-container" id="assets-grid">
+            <!-- Dynamic Assets will be injected here -->
+        </div>
+    </main>
+
+    <!-- Floating Actions -->
+    <div class="floating-actions">
+        <button class="action-btn"><i class="fas fa-question"></i></button>
+        <button class="action-btn"><i class="fas fa-users"></i></button>
+        <button class="action-btn"><i class="fas fa-calendar"></i></button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
